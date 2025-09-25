@@ -7,8 +7,23 @@
 </head>
 <body>
   <h1>Escape Room Demo</h1>
-  <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+  <!-- Contador -->
+  <div id="contador">Tiempo: 60</div>
+
+  <!-- Juego -->
+  <div id="juego">
+    <p id="pregunta">Aquí aparecerán las preguntas</p>
+    <input type="text" id="respuesta" placeholder="Escribe tu respuesta">
+    <button onclick="verificarRespuesta()">Responder</button>
+  </div>
+
+  <!-- Imagen del personaje -->
+  <div id="escenario">
+    <img src="img/personaje.png" alt="Personaje" width="120">
+  </div>
 
   <script src="script.js"></script>
 </body>
 </html>
+
